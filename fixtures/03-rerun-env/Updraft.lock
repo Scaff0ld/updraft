@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "packages": {
+    "rerun-env 0.1.0 (workspace+/home/scaffold/Dev/Updraft/fixtures/03-rerun-env)": {
+      "name": "rerun-env",
+      "version": "0.1.0",
+      "source": "workspace+/home/scaffold/Dev/Updraft/fixtures/03-rerun-env",
+      "checksum": null,
+      "dependencies": {}
+    }
+  }
+}

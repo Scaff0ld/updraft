@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "packages": {
+    "app 0.1.0 (workspace+/home/scaffold/Dev/Updraft/fixtures/04-proc-macro-features/app)": {
+      "name": "app",
+      "version": "0.1.0",
+      "source": "workspace+/home/scaffold/Dev/Updraft/fixtures/04-proc-macro-features/app",
+      "checksum": null,
+      "dependencies": {
+        "derive-mac": "derive-mac 0.1.0 (workspace+/home/scaffold/Dev/Updraft/fixtures/04-proc-macro-features/derive-mac)"
+      }
+    },
+    "derive-mac 0.1.0 (workspace+/home/scaffold/Dev/Updraft/fixtures/04-proc-macro-features/derive-mac)": {
+      "name": "derive-mac",
+      "version": "0.1.0",
+      "source": "workspace+/home/scaffold/Dev/Updraft/fixtures/04-proc-macro-features/derive-mac",
+      "checksum": null,
+      "dependencies": {}
+    }
+  }
+}

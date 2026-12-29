@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "packages": {
+    "app 0.1.0 (workspace+/home/scaffold/Dev/Updraft/fixtures/05-feature-unification/app)": {
+      "name": "app",
+      "version": "0.1.0",
+      "source": "workspace+/home/scaffold/Dev/Updraft/fixtures/05-feature-unification/app",
+      "checksum": null,
+      "dependencies": {
+        "common": "common 0.1.0 (workspace+/home/scaffold/Dev/Updraft/fixtures/05-feature-unification/common)",
+        "liba": "liba 0.1.0 (workspace+/home/scaffold/Dev/Updraft/fixtures/05-feature-unification/liba)",
+        "libb": "libb 0.1.0 (workspace+/home/scaffold/Dev/Updraft/fixtures/05-feature-unification/libb)"
+      }
+    },
+    "common 0.1.0 (workspace+/home/scaffold/Dev/Updraft/fixtures/05-feature-unification/common)": {
+      "name": "common",
+      "version": "0.1.0",
+      "source": "workspace+/home/scaffold/Dev/Updraft/fixtures/05-feature-unification/common",
+      "checksum": null,
+      "dependencies": {}
+    },
+    "liba 0.1.0 (workspace+/home/scaffold/Dev/Updraft/fixtures/05-feature-unification/liba)": {
+      "name": "liba",
+      "version": "0.1.0",
+      "source": "workspace+/home/scaffold/Dev/Updraft/fixtures/05-feature-unification/liba",
+      "checksum": null,
+      "dependencies": {
+        "common": "common 0.1.0 (workspace+/home/scaffold/Dev/Updraft/fixtures/05-feature-unification/common)"
+      }
+    },
+    "libb 0.1.0 (workspace+/home/scaffold/Dev/Updraft/fixtures/05-feature-unification/libb)": {
+      "name": "libb",
+      "version": "0.1.0",
+      "source": "workspace+/home/scaffold/Dev/Updraft/fixtures/05-feature-unification/libb",
+      "checksum": null,
+      "dependencies": {
+        "common": "common 0.1.0 (workspace+/home/scaffold/Dev/Updraft/fixtures/05-feature-unification/common)"
+      }
+    }
+  }
+}

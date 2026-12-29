@@ -1,0 +1,3 @@
+[workspace]
+members = ["app", "derive-mac"]
+resolver = "2"

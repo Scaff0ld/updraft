@@ -1,0 +1,9 @@
+[package]
+name = "app"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+liba = { path = "../liba" }
+libb = { path = "../libb" }
+common = { path = "../common" }

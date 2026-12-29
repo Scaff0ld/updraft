@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "packages": {
+    "app 0.1.0 (workspace+/home/scaffold/Dev/Updraft/fixtures/02-build-dep-env/app)": {
+      "name": "app",
+      "version": "0.1.0",
+      "source": "workspace+/home/scaffold/Dev/Updraft/fixtures/02-build-dep-env/app",
+      "checksum": null,
+      "dependencies": {
+        "lib-with-build": "lib-with-build 0.1.0 (workspace+/home/scaffold/Dev/Updraft/fixtures/02-build-dep-env/lib-with-build)"
+      }
+    },
+    "lib-with-build 0.1.0 (workspace+/home/scaffold/Dev/Updraft/fixtures/02-build-dep-env/lib-with-build)": {
+      "name": "lib-with-build",
+      "version": "0.1.0",
+      "source": "workspace+/home/scaffold/Dev/Updraft/fixtures/02-build-dep-env/lib-with-build",
+      "checksum": null,
+      "dependencies": {}
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "packages": {
+    "app 0.1.0 (workspace+/home/scaffold/Dev/Updraft/fixtures/01-cfg-target/app)": {
+      "name": "app",
+      "version": "0.1.0",
+      "source": "workspace+/home/scaffold/Dev/Updraft/fixtures/01-cfg-target/app",
+      "checksum": null,
+      "dependencies": {}
+    },
+    "winonly 0.1.0 (workspace+/home/scaffold/Dev/Updraft/fixtures/01-cfg-target/winonly)": {
+      "name": "winonly",
+      "version": "0.1.0",
+      "source": "workspace+/home/scaffold/Dev/Updraft/fixtures/01-cfg-target/winonly",
+      "checksum": null,
+      "dependencies": {}
+    }
+  }
+}
